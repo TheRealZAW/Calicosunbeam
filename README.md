@@ -84,10 +84,10 @@ Then visit `http://localhost:8000/`.
 
 The live site is a Caddy container serving this repo as static files (`file_server`, no reverse proxy logic beyond gzip). A separate container syncs the checkout on disk; it isn't scheduled, so a new push doesn't go live until that container is re-run.
 
-`tools/` is a git submodule pointing at [Calicosunbeam-tools](https://github.com/TherealJoeyw/Calicosunbeam-tools). The sync container runs `git submodule update --init --recursive` after `git pull` so both repos update together. When cloning locally, use:
+`tools/` is a git submodule pointing at [Calicosunbeam-tools](https://github.com/TheRealZAW/Calicosunbeam-tools). The sync container runs `git submodule update --init --recursive` after `git pull` so both repos update together. When cloning locally, use:
 
 ```
-git clone --recurse-submodules https://github.com/TherealJoeyw/Calicosunbeam.git
+git clone --recurse-submodules https://github.com/TheRealZAW/Calicosunbeam.git
 ```
 
 or after a plain clone:
