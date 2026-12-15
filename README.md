@@ -20,7 +20,7 @@ garden/
 creative/
   index.html            "Creative Works" hub page
   cassette-tape-assets/
-    index.html            printable j-cards and labels, ported from the old Neocities page
+    index.html            printable j-cards and labels
     images/               the full-resolution album art
     images/thumbs/        small JPEG previews used on the page itself
   Astrophotography/

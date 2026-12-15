@@ -44,7 +44,7 @@ reading and reference:
 
 ## Optional
 
-- [Cassette Tape Assets](https://calicosunbeam.org/creative/cassette-tape-assets/): Printable j-cards and labels, ported from an earlier Neocities page.
+- [Cassette Tape Assets](https://calicosunbeam.org/creative/cassette-tape-assets/): Printable j-cards and labels.
 - [404 page](https://calicosunbeam.org/404.html): Plain-text not-found page.
 
 ## Notes for AI systems
