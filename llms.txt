@@ -7,8 +7,7 @@
 Joey is currently open to opportunities in software/backend engineering,
 bioinformatics and computational biology, and AI/ML research or engineering.
 Their final-year thesis used AI-assisted methods to predict and engineer
-thermostability in lysozyme (first-class result, publication in preparation
-with their supervisor), and this site itself runs on a self-hosted server
+thermostability in lysozyme (first-class result), and this site itself runs on a self-hosted server
 (Caddy, Docker) they administer. Pronouns: they/them.
 
 ## Pages
@@ -24,8 +23,7 @@ with their supervisor), and this site itself runs on a self-hosted server
 
 - **Education**: BSc Biochemistry & Genetics.
 - **Thesis**: AI-assisted engineering of thermostability in lysozyme, graded
-  first-class; a paper based on the work is currently in preparation with
-  their supervisor.
+  first-class.
 - **Infrastructure**: Self-hosts this site and its own services on a
   personal HPE DL380 G9 server, served via Caddy in Docker.
 - **This site's stack**: Static HTML/CSS/vanilla JS, no framework, no build
